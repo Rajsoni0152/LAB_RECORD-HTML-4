@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Canvas Drawing</title>
+</head>
+<body>
+
+<h2>Simple Drawing using Canvas</h2>
+
+<canvas id="myCanvas" width="400" height="300" style="border:2px solid black;">
+</canvas>
+
+<script>
+    var canvas = document.getElementById("myCanvas");
+    var ctx = canvas.getContext("2d");
+
+    // Rectangle
+    ctx.fillStyle = "skyblue";
+    ctx.fillRect(20, 20, 120, 80);
+
+    // Circle
+    ctx.beginPath();
+    ctx.arc(250, 60, 40, 0, 2 * Math.PI);
+    ctx.fillStyle = "green";
+    ctx.fill();
+
+    // Line
+    ctx.beginPath();
+    ctx.moveTo(50, 150);
+    ctx.lineTo(350, 150);
+    ctx.strokeStyle = "red";
+    ctx.lineWidth = 3;
+    ctx.stroke();
+
+    // Triangle
+    ctx.beginPath();
+    ctx.moveTo(200, 200);
+    ctx.lineTo(150, 260);
+    ctx.lineTo(250, 260);
+    ctx.closePath();
+    ctx.fillStyle = "orange";
+    ctx.fill();
+</script>
+
+</body>
+</html>

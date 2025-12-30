@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create and Manipulate Elements</title>
+</head>
+<body>
+
+<h2>Create & Manipulate Child Nodes</h2>
+
+<button onclick="addItem()">Append (Add)</button>
+<button onclick="removeItem()">Remove</button>
+<button onclick="modifyItem()">Modify</button>
+
+<ul id="list">
+    <li>Item 1</li>
+</ul>
+
+<script>
+function addItem() {
+    let newItem = document.createElement("li");
+    newItem.innerHTML = "New Item";
+    document.getElementById("list").appendChild(newItem);
+}
+
+function removeItem() {
+    let list = document.getElementById("list");
+    if (list.children.length > 0) {
+        list.removeChild(list.lastChild);
+    }
+}
+
+function modifyItem() {
+    let list = document.getElementById("list");
+    if (list.children.length > 0) {
+        let newItem = document.createElement("li");
+        newItem.innerHTML = "Modified Item";
+        list.replaceChild(newItem, list.firstChild);
+    }
+}
+</script>
+
+</body>
+</html>

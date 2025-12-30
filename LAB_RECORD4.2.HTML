@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Show Hide & Toggle Class</title>
+
+    <style>
+        #text {
+            font-size: 18px;
+            margin-top: 20px;
+        }
+
+        .colorChange {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Show / Hide Example</h2>
+
+<button onclick="hideText()">Hide</button>
+<button onclick="showText()">Show</button>
+<button onclick="toggleColor()">Toggle Color</button>
+
+<p id="text">This is a sample text.</p>
+
+<script>
+function hideText() {
+    document.getElementById("text").style.display = "none";
+}
+
+function showText() {
+    document.getElementById("text").style.display = "block";
+}
+
+function toggleColor() {
+    document.getElementById("text").classList.toggle("colorChange");
+}
+</script>
+
+</body>
+</html>

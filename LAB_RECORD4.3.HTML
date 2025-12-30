@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Remove Class</title>
+
+    <style>
+        #box {
+            width: 200px;
+            height: 100px;
+            border: 2px solid black;
+            margin-top: 20px;
+            text-align: center;
+            line-height: 100px;
+        }
+
+        .highlight {
+            background-color: yellow;
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Add / Remove CSS Class Example</h2>
+
+<button onclick="addClass()">Add Class</button>
+<button onclick="removeClass()">Remove Class</button>
+
+<div id="box">Sample Box</div>
+
+<script>
+function addClass() {
+    document.getElementById("box").classList.add("highlight");
+}
+
+function removeClass() {
+    document.getElementById("box").classList.remove("highlight");
+}
+</script>
+
+</body>
+</html>

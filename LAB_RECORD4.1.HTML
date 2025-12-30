@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM Manipulation</title>
+</head>
+<body>
+
+<h2>Simple DOM Manipulation</h2>
+
+<p id="text1">This is first text.</p>
+<p class="text2">This is second text.</p>
+
+<button onclick="changeText()">Change Text</button>
+
+<script>
+function changeText() {
+    document.getElementById("text1").innerHTML =
+        "Text changed using getElementById()";
+
+    document.querySelector(".text2").innerHTML =
+        "Text changed using querySelector()";
+}
+</script>
+
+</body>
+</html>
